@@ -28,7 +28,7 @@ I have a patreon: [click here](<https://www.patreon.com/streetspec>).
 
 ### How do I get my patreon supporter discord role?
 Link your discord account to your patreon account. if you cant / it doesnt work, please use the [#patreon-access](discord://discord.com/channels/1448022502969315440/1483228116985053274) channel in the discord server.
-### Do you have ___ social media?
+### Do you have [] social media?
 I have social media accounts for Instagram, Youtube and TikTok.
 
 ### How to get the OG role on discord?
@@ -47,7 +47,7 @@ At some point in development, I will choose the music artists I want to work wit
 ### Can I help you with 3d modeling/programming?
 I am currently not looking for 3d modelers or programming help, however if you make 3d models for the game and they meet my quality standards, I am not against integrating them.
 
-### I own _____ car and I would like to help with the project 
+### I own [] car and I would like to help with the project 
 If you own a jdm car from 1980-2010, your help may come in handy. However this will be later in development when I'm adding new cars to the game.
 
 ### Why haven't you replied to my message?
@@ -57,5 +57,5 @@ I will reply to messages that I'm interested in. Pls don't friend me on discord 
 ### I am a game scout/publishing company, we would like to help market/publish your game.
 I am not currently looking for publishers, but feel free to message me anyways.
 
-### I speak X language, can I help with translations?
+### I speak [] language, can I help with translations?
 I am not currently looking for translators, but if you speak some really niche language and are willing to do free translations I am open to DMs.

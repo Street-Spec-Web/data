@@ -11,13 +11,15 @@ Yes : [click here](<https://store.steampowered.com/app/4230950/StreetSpec/>).
 ### What will it release on?
 Windows PC = Yes
 
-MacOS & Linux = Possible
+MacOS & Linux & PS5 = Possible
 
-Consoles & Mobile = Unlikely
+Xbox = Less likely
+
+Mobile = No
 
 
 ### How much will it cost?
-About 15€ / $17 / £13
+About 15€ / $17 / £13, with regional adjustments
 
 ## Social media / donations
 
@@ -35,11 +37,12 @@ It's a secret.
 ## Outreach / help on Street Spec
 
 ### Can I be a tester?
-Probably not, also I'm not even doing any kind of testing yet, that comes later in development.
+Probably not, I am not actively looking for testers, and messaging me to ask if you can "test" the game will probably bring your chances down to 0
 
 ### Can I make music for your game?
 You can put your info into this google form: [click here](<https://docs.google.com/forms/d/e/1FAIpQLSfmvRVsiGEgLlHw2oi8eY83uIdt_XTXduE0klHHltabqCNUkQ/viewform?usp=header%3E>).  
-I get a lot of requests about this so I am unlikely to reply to your DM if it's about music, unless you're some kinda famous artist.
+As there are a lot of people that contact me, I am unlikely to reply to your DM if it's about music, unless you're some kinda famous artist.
+At some point in development, I will choose the music artists I want to work with from the submissions, and will contact them directly.
 
 ### Can I help you with 3d modeling/programming?
 I am currently not looking for 3d modelers or programming help, however if you make 3d models for the game and they meet my quality standards, I am not against integrating them.
@@ -48,7 +51,11 @@ I am currently not looking for 3d modelers or programming help, however if you m
 If you own a jdm car from 1980-2010, your help may come in handy. However this will be later in development when I'm adding new cars to the game.
 
 ### Why haven't you replied to my message?
-Give it two weeks, otherwise I'm probably not particularly interested in your message. If you really need a reply try dming me on discord or patreon, you may be a bit more likely to get a response.
+If you really need a reply try dming me on discord or patreon, you may be a bit more likely to get a response. 
+I will reply to messages that I'm interested in. Pls don't friend me on discord without sending me a message request, I wont accept your request if I dont know who u are.
 
 ### I am a game scout/publishing company, we would like to help market/publish your game.
 I am not currently looking for publishers, but feel free to message me anyways.
+
+### I speak X language, can I help with translations?
+I am not currently looking for translators, but if you speak some really niche language and are willing to do free translations I am open to DMs.
